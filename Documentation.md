@@ -12,7 +12,7 @@ The webserver then gets configured to accept JSON request bodies by using anothe
 ```
 app.use(bodyParser.json());
 ```
-The individual API endpoints for data exchange are declared with their http verb (get, put, delete, ...), a path and anonymous function for handling the request and producing the response. 
+The individual API endpoints for data exchange are declared with their http verb (get, put, delete, ...), a path and an anonymous function for handling the request and producing the response. 
 ```
 app.get('<PATH>', function (req, res) {
   <HANDLER CODE>
