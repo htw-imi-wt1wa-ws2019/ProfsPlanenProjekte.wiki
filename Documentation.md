@@ -31,7 +31,7 @@ const pool = mariadb.createPool({
 A connection can be requested from the pool with the function `getConnection()` and used to send a query to the database using the `query(<QUERY_STRING>)` function.
 
 ## Frontend
-The frontend is written with the JavaScript-based library [Vue.js](https://vuejs.org/). For the development of this application, a variant `Vue-CLI` was chosen that features command-line operations to create and maintain the application e.g creating new Vue pages. The design is material-based and uses a CSS library called `VueMaterial` for predefined components.
+The frontend is written with the JavaScript-based library [Vue.js](https://vuejs.org/). For the development of this application, a variant `Vue-CLI` was chosen that features command-line operations to create and maintain the application e.g creating new Vue pages. The design is material-based and uses a CSS library called `VueMaterial` for predefined component styles.
 
 To communicate with the backend the [Vue AXIOS ](https://vuejs.org/v2/cookbook/using-axios-to-consume-apis.html) api is used.
 
