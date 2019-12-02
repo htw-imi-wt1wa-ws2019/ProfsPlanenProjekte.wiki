@@ -20,13 +20,13 @@ app.<verb>('<PATH>', function (req, res) {
 ```
 To communicate with the MariaDB database in which all the project data is saved, the NodeJS package `mariadb` is used. The queries are sent through a connection pool which is initiated once at launch.
 ```
-const con = mariadb.createPool({
-  host: '<IP>',
-  user: '<USER>',
-  password: '<PASWORD>',
-  database: '<DATABASE>',
+const pool = mariadb.createPool({
+  host: '127.0.0.1',
+  user: 'root',
+  password: 'root',
+  database: 'profs_planen_projekte',
   connectionLimit: 5
-}).getConnection();
+});
 ```
 A connection can be requested from the pool with the function `getConnection()` and used to send a query to the database using the `query(<QUERY_STRING>)` function.
 
